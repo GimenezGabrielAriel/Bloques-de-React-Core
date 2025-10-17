@@ -1,0 +1,10 @@
+#root {
+  margin: 0;
+  padding: 0;
+}
+.container {
+    width: 950px;
+    background-color: #eaeaea;
+    padding: 10px;
+    display: inline-block;
+}
